@@ -6,7 +6,7 @@ I'm a Computer Science graduate from the University of Essex, based in Colcheste
 
 ## What I've shipped in Jenkins
 
-I became a maintainer of [HTTP Request](https://github.com/jenkins-infra/repository-permissions-updater/pull/5534) and [Run Condition](https://github.com/jenkins-infra/repository-permissions-updater/pull/5554) in December 2026. I review pull requests, write regression tests and manage releases.
+I became a maintainer of [HTTP Request](https://github.com/jenkinsci/http-request-plugin) and [Run Condition](https://github.com/jenkins-infra/repository-permissions-updater/pull/5554) in December 2026. I review pull requests, write regression tests and manage releases.
 
 - **HTTP Request.** I managed [12 releases](https://github.com/jenkinsci/http-request-plugin/releases) between 16 and 20 December 2026. Pipelines can now [stream responses from agents](https://github.com/jenkinsci/http-request-plugin/pull/368) and read the status and headers before the download finishes. I also fixed [requests that stayed open after a build was cancelled](https://github.com/jenkinsci/http-request-plugin/pull/389) and made [HTTPS connection setup respect the configured timeout](https://github.com/jenkinsci/http-request-plugin/pull/391).
 - **Run Condition.** A job set to run between `23:00` and `06:00` rejected `00:15`. I [fixed the overnight comparison](https://github.com/jenkinsci/run-condition-plugin/pull/192) and added regression tests for both ends of the window. The fix shipped in [release 301](https://github.com/jenkinsci/run-condition-plugin/releases/tag/301.va_93cdb_a_06016).
