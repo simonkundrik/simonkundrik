@@ -1,20 +1,21 @@
 # Hi, I'm Simon
 
-I maintain two Jenkins plugins, [HTTP Request](https://plugins.jenkins.io/http_request/) and [Run Condition](https://plugins.jenkins.io/run-condition/). I also run [Kundrik Apps](https://kundrikapps.co.uk), where I build tools for Jira, Confluence and workflow automation.
+I maintain three Jenkins plugins, [HTTP Request](https://github.com/jenkinsci/http-request-plugin), [Run Condition](https://github.com/jenkinsci/run-condition-plugin) and [Job DSL](https://github.com/jenkinsci/job-dsl-plugin). I also run [Kundrik Apps](https://kundrikapps.co.uk), where I build tools for Jira, Confluence and workflow automation.
 
 I'm a Computer Science graduate from the University of Essex, based in Colchester, UK. I'm open to graduate software engineering roles in London, hybrid or remote, especially in developer tools, CI/CD and test automation.
 
 ## What I've shipped in Jenkins
 
-I became a maintainer of [HTTP Request](https://github.com/jenkinsci/http-request-plugin) and [Run Condition](https://github.com/jenkins-infra/repository-permissions-updater/pull/5554) in December 2026. I review pull requests, write regression tests and manage releases.
+I joined the maintainer teams for all three plugins in December 2026. I review pull requests, write regression tests and manage releases.
 
 - **HTTP Request.** I managed [12 releases](https://github.com/jenkinsci/http-request-plugin/releases) between 16 and 20 December 2026. Pipelines can now [stream responses from agents](https://github.com/jenkinsci/http-request-plugin/pull/368) and read the status and headers before the download finishes. I also fixed [requests that stayed open after a build was cancelled](https://github.com/jenkinsci/http-request-plugin/pull/389) and made [HTTPS connection setup respect the configured timeout](https://github.com/jenkinsci/http-request-plugin/pull/391).
 - **Run Condition.** A job set to run between `23:00` and `06:00` rejected `00:15`. I [fixed the overnight comparison](https://github.com/jenkinsci/run-condition-plugin/pull/192) and added regression tests for both ends of the window. The fix shipped in [release 301](https://github.com/jenkinsci/run-condition-plugin/releases/tag/301.va_93cdb_a_06016).
+- **[Job DSL](https://github.com/jenkinsci/job-dsl-plugin).** I added a [dry run option](https://github.com/jenkinsci/job-dsl-plugin/pull/2695) to Freestyle and Pipeline builds. Teams can now preview which jobs a script would create, update or remove before applying the changes.
 - **Core and tooling.** My [7 merged changes to Jenkins core](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr+author%3Asimonkundrik+is%3Amerged) include giving screen readers a name for each Configure link. My [13 changes to the plugin installation manager](https://github.com/jenkinsci/plugin-installation-manager-tool/pulls?q=is%3Apr+author%3Asimonkundrik+is%3Amerged) cover dependency resolution, manifest parsing and cache isolation.
 
 ## Open source
 
-As of December 2026, I've had [175 pull requests merged across 35 public repositories outside my own account](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asimonkundrik+-user%3Asimonkundrik). Of those, [100 were in the Jenkins project](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3Asimonkundrik+org%3Ajenkinsci+org%3Ajenkins-infra) (98 in `jenkinsci` and 2 in `jenkins-infra`).
+As of December 2026, I've had [203 pull requests merged across 36 public repositories outside my own account](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asimonkundrik+-user%3Asimonkundrik). Of those, [128 were in the Jenkins project](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3Asimonkundrik+org%3Ajenkinsci+org%3Ajenkins-infra) (125 in `jenkinsci` and 3 in `jenkins-infra`).
 
 I like finding bugs that quietly give the wrong answer. I usually start with a small failing example, then check it against a spec, another implementation or a real browser.
 
