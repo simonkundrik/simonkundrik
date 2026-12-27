@@ -21,10 +21,10 @@ I like finding bugs that quietly give the wrong answer. I usually start with a s
 
 | Project | What I fixed |
 | --- | --- |
-| [udecimal](https://github.com/quagmt/udecimal/pull/52) Â· Go | Decoding `1.23` into a reused variable could leave digits from the previous value. |
-| [cron-parser](https://github.com/harrisiirak/cron-parser/pull/471) Â· TypeScript | A daylight saving change that removed the midnight hour could skip a whole day. |
-| [react-colorful](https://github.com/omgovich/react-colorful/pull/245) Â· TypeScript | A malformed colour with 50,000 digits took 18 seconds to reject. My fix brought it down to about 1 ms in the same test. |
-| [gofakeit](https://github.com/brianvoe/gofakeit/pull/413) Â· Go | Generated routing numbers could fail their own checksum. I also fixed [nine-character ISBN-10s](https://github.com/brianvoe/gofakeit/pull/412). |
+| [udecimal](https://github.com/quagmt/udecimal/pull/52) · Go | Decoding `1.23` into a reused variable could leave digits from the previous value. |
+| [cron-parser](https://github.com/harrisiirak/cron-parser/pull/471) · TypeScript | A daylight saving change that removed the midnight hour could skip a whole day. |
+| [react-colorful](https://github.com/omgovich/react-colorful/pull/245) · TypeScript | A malformed colour with 50,000 digits took 18 seconds to reject. My fix brought it down to about 1 ms in the same test. |
+| [gofakeit](https://github.com/brianvoe/gofakeit/pull/413) · Go | Generated routing numbers could fail their own checksum. I also fixed [nine-character ISBN-10s](https://github.com/brianvoe/gofakeit/pull/412). |
 
 I've also contributed to [Vue](https://github.com/vuejs/core/pull/16161), [ws](https://github.com/websockets/ws/pulls?q=is%3Apr+author%3Asimonkundrik+is%3Amerged), [Pydantic Extra Types](https://github.com/pydantic/pydantic-extra-types/pulls?q=is%3Apr+author%3Asimonkundrik+is%3Amerged) and [validator.js](https://github.com/validatorjs/validator.js/pulls?q=is%3Apr+author%3Asimonkundrik+is%3Amerged). I use coding assistants in my day-to-day work and verify the changes I submit.
 
@@ -35,4 +35,4 @@ I've also contributed to [Vue](https://github.com/vuejs/core/pull/16161), [ws](h
 - **[Tuore](https://github.com/simonkundrik/tuore-app)**. A meal planner that builds recipes around local supermarket stock and prices.
 - **[Kindred](https://github.com/simonkundrik/kindred)**. A browser-based quiz that matches pets to your routine and their temperament.
 
-[LinkedIn](https://www.linkedin.com/in/simon-kundrik-aa2b40204/) Â· [Kundrik Apps](https://kundrikapps.co.uk)
+[LinkedIn](https://www.linkedin.com/in/simon-kundrik-aa2b40204/) · [Kundrik Apps](https://kundrikapps.co.uk)
